@@ -1,0 +1,200 @@
+﻿2026-06-10 12:48:10 Starting migration from 'D:\projekti\blse_mig\Berza-2026.mdb' to 'localhost.FineraTestInterfin.mig'.
+2026-06-10 12:48:11 Connected to Access with Microsoft.ACE.OLEDB.16.0.
+2026-06-10 12:48:11 Connected to SQL Server with Windows authentication.
+2026-06-10 12:48:11 Discovered 56 Access tables.
+2026-06-10 12:48:12 Renamed SQL column for collation uniqueness: nalozi.Potražuje -> Potražuje_2
+2026-06-10 12:48:12 Dropped existing foreign keys that reference target tables.
+2026-06-10 12:48:12 Dropped table if present: mig.ZaglavljeFakt
+2026-06-10 12:48:12 Dropped table if present: mig.Workabsence
+2026-06-10 12:48:12 Dropped table if present: mig.Vrsta dokumenta
+2026-06-10 12:48:12 Dropped table if present: mig.TipoviKorisnika
+2026-06-10 12:48:12 Dropped table if present: mig.Switchboard Items
+2026-06-10 12:48:12 Dropped table if present: mig.stavke-otc
+2026-06-10 12:48:12 Dropped table if present: mig.StavkeKorisnika
+2026-06-10 12:48:12 Dropped table if present: mig.Stavke_Racuna
+2026-06-10 12:48:12 Dropped table if present: mig.stavke rn otc
+2026-06-10 12:48:12 Dropped table if present: mig.Sheet11
+2026-06-10 12:48:12 Dropped table if present: mig.Sheet1
+2026-06-10 12:48:12 Dropped table if present: mig.SALDBLAG
+2026-06-10 12:48:12 Dropped table if present: mig.robe
+2026-06-10 12:48:12 Dropped table if present: mig.rj
+2026-06-10 12:48:12 Dropped table if present: mig.REV
+2026-06-10 12:48:12 Dropped table if present: mig.Radnici
+2026-06-10 12:48:12 Dropped table if present: mig.RacuniFirme
+2026-06-10 12:48:12 Dropped table if present: mig.PROMET
+2026-06-10 12:48:12 Dropped table if present: mig.PoreskeGrupe
+2026-06-10 12:48:12 Dropped table if present: mig.Poreske grupe
+2026-06-10 12:48:12 Dropped table if present: mig.poplist2
+2026-06-10 12:48:12 Dropped table if present: mig.PopisnaLista
+2026-06-10 12:48:12 Dropped table if present: mig.Popis
+2026-06-10 12:48:12 Dropped table if present: mig.PLAN
+2026-06-10 12:48:12 Dropped table if present: mig.Paste Errors
+2026-06-10 12:48:12 Dropped table if present: mig.PARTNERI-napomene
+2026-06-10 12:48:12 Dropped table if present: mig.PARTNERI
+2026-06-10 12:48:13 Dropped table if present: mig.otc-fakt
+2026-06-10 12:48:13 Dropped table if present: mig.OTC
+2026-06-10 12:48:13 Dropped table if present: mig.OS1
+2026-06-10 12:48:13 Dropped table if present: mig.OS
+2026-06-10 12:48:13 Dropped table if present: mig.Name AutoCorrect Save Failures
+2026-06-10 12:48:13 Dropped table if present: mig.nalozi
+2026-06-10 12:48:13 Dropped table if present: mig.KursnaLista
+2026-06-10 12:48:13 Dropped table if present: mig.KUfdetails
+2026-06-10 12:48:13 Dropped table if present: mig.KUF
+2026-06-10 12:48:13 Dropped table if present: mig.konta
+2026-06-10 12:48:13 Dropped table if present: mig.Knjizenja po obveznicama
+2026-06-10 12:48:13 Dropped table if present: mig.knjizenja
+2026-06-10 12:48:13 Dropped table if present: mig.KnjFak
+2026-06-10 12:48:13 Dropped table if present: mig.Kartice
+2026-06-10 12:48:13 Dropped table if present: mig.Import$_ImportErrors
+2026-06-10 12:48:13 Dropped table if present: mig.Import
+2026-06-10 12:48:13 Dropped table if present: mig.hov
+2026-06-10 12:48:13 Dropped table if present: mig.Grupe partnera
+2026-06-10 12:48:13 Dropped table if present: mig.GRUPE
+2026-06-10 12:48:13 Dropped table if present: mig.FIRMA
+2026-06-10 12:48:13 Dropped table if present: mig.fakture
+2026-06-10 12:48:13 Dropped table if present: mig.Dokumenti
+2026-06-10 12:48:13 Dropped table if present: mig.Dnevnik3
+2026-06-10 12:48:13 Dropped table if present: mig.dnevnik
+2026-06-10 12:48:13 Dropped table if present: mig.BLPROMET
+2026-06-10 12:48:13 Dropped table if present: mig.BLAGAJNE
+2026-06-10 12:48:13 Dropped table if present: mig.B STANJA
+2026-06-10 12:48:13 Dropped table if present: mig.AOPSTRUKTURA
+2026-06-10 12:48:13 Dropped table if present: mig.AOP
+2026-06-10 12:48:14 Created table: mig.AOP
+2026-06-10 12:48:14 Created table: mig.AOPSTRUKTURA
+2026-06-10 12:48:14 Created table: mig.B STANJA
+2026-06-10 12:48:14 Created table: mig.BLAGAJNE
+2026-06-10 12:48:14 Created table: mig.BLPROMET
+2026-06-10 12:48:14 Created table: mig.dnevnik
+2026-06-10 12:48:14 Created table: mig.Dnevnik3
+2026-06-10 12:48:14 Created table: mig.Dokumenti
+2026-06-10 12:48:14 Created table: mig.fakture
+2026-06-10 12:48:14 Created table: mig.FIRMA
+2026-06-10 12:48:14 Created table: mig.GRUPE
+2026-06-10 12:48:14 Created table: mig.Grupe partnera
+2026-06-10 12:48:14 Created table: mig.hov
+2026-06-10 12:48:14 Created table: mig.Import
+2026-06-10 12:48:14 Created table: mig.Import$_ImportErrors
+2026-06-10 12:48:14 Created table: mig.Kartice
+2026-06-10 12:48:14 Created table: mig.KnjFak
+2026-06-10 12:48:14 Created table: mig.knjizenja
+2026-06-10 12:48:14 Created table: mig.Knjizenja po obveznicama
+2026-06-10 12:48:14 Created table: mig.konta
+2026-06-10 12:48:14 Created table: mig.KUF
+2026-06-10 12:48:14 Created table: mig.KUfdetails
+2026-06-10 12:48:14 Created table: mig.KursnaLista
+2026-06-10 12:48:14 Created table: mig.nalozi
+2026-06-10 12:48:14 Created table: mig.Name AutoCorrect Save Failures
+2026-06-10 12:48:14 Created table: mig.OS
+2026-06-10 12:48:14 Created table: mig.OS1
+2026-06-10 12:48:14 Created table: mig.OTC
+2026-06-10 12:48:14 Created table: mig.otc-fakt
+2026-06-10 12:48:15 Created table: mig.PARTNERI
+2026-06-10 12:48:15 Created table: mig.PARTNERI-napomene
+2026-06-10 12:48:15 Created table: mig.Paste Errors
+2026-06-10 12:48:15 Created table: mig.PLAN
+2026-06-10 12:48:15 Created table: mig.Popis
+2026-06-10 12:48:15 Created table: mig.PopisnaLista
+2026-06-10 12:48:15 Created table: mig.poplist2
+2026-06-10 12:48:15 Created table: mig.Poreske grupe
+2026-06-10 12:48:15 Created table: mig.PoreskeGrupe
+2026-06-10 12:48:15 Created table: mig.PROMET
+2026-06-10 12:48:15 Created table: mig.RacuniFirme
+2026-06-10 12:48:15 Created table: mig.Radnici
+2026-06-10 12:48:15 Created table: mig.REV
+2026-06-10 12:48:15 Created table: mig.rj
+2026-06-10 12:48:15 Created table: mig.robe
+2026-06-10 12:48:15 Created table: mig.SALDBLAG
+2026-06-10 12:48:15 Created table: mig.Sheet1
+2026-06-10 12:48:15 Created table: mig.Sheet11
+2026-06-10 12:48:15 Created table: mig.stavke rn otc
+2026-06-10 12:48:15 Created table: mig.Stavke_Racuna
+2026-06-10 12:48:15 Created table: mig.StavkeKorisnika
+2026-06-10 12:48:15 Created table: mig.stavke-otc
+2026-06-10 12:48:15 Created table: mig.Switchboard Items
+2026-06-10 12:48:15 Created table: mig.TipoviKorisnika
+2026-06-10 12:48:15 Created table: mig.Vrsta dokumenta
+2026-06-10 12:48:15 Created table: mig.Workabsence
+2026-06-10 12:48:15 Created table: mig.ZaglavljeFakt
+2026-06-10 12:48:26 Imported table: mig.AOP (5 rows).
+2026-06-10 12:48:26 Imported table: mig.AOPSTRUKTURA (7 rows).
+2026-06-10 12:48:26 Imported table: mig.B STANJA (1 rows).
+2026-06-10 12:48:26 Imported table: mig.BLAGAJNE (3 rows).
+2026-06-10 12:48:27 Imported table: mig.BLPROMET (2662 rows).
+2026-06-10 12:48:27 Imported table: mig.dnevnik (9917 rows).
+2026-06-10 12:48:28 Imported table: mig.Dnevnik3 (27778 rows).
+2026-06-10 12:48:28 Imported table: mig.Dokumenti (46 rows).
+2026-06-10 12:48:28 Imported table: mig.fakture (514 rows).
+2026-06-10 12:48:28 Imported table: mig.FIRMA (1 rows).
+2026-06-10 12:48:28 Imported table: mig.GRUPE (17 rows).
+2026-06-10 12:48:28 Imported table: mig.Grupe partnera (23 rows).
+2026-06-10 12:48:28 Imported table: mig.hov (500 rows).
+2026-06-10 12:48:28 Imported table: mig.Import (0 rows).
+2026-06-10 12:48:28 Imported table: mig.Import$_ImportErrors (0 rows).
+2026-06-10 12:48:28 Imported table: mig.Kartice (0 rows).
+2026-06-10 12:48:28 Imported table: mig.KnjFak (12 rows).
+2026-06-10 12:48:28 Imported table: mig.knjizenja (12 rows).
+2026-06-10 12:48:28 Imported table: mig.Knjizenja po obveznicama (92 rows).
+2026-06-10 12:48:28 Imported table: mig.konta (2 rows).
+2026-06-10 12:48:28 Imported table: mig.KUF (2689 rows).
+2026-06-10 12:48:28 Imported table: mig.KUfdetails (0 rows).
+2026-06-10 12:48:28 Imported table: mig.KursnaLista (2 rows).
+2026-06-10 12:48:28 Imported table: mig.nalozi (53 rows).
+2026-06-10 12:48:28 Imported table: mig.Name AutoCorrect Save Failures (1 rows).
+2026-06-10 12:48:28 Imported table: mig.OS (982 rows).
+2026-06-10 12:48:28 Imported table: mig.OS1 (408 rows).
+2026-06-10 12:48:28 Imported table: mig.OTC (570 rows).
+2026-06-10 12:48:28 Imported table: mig.otc-fakt (540 rows).
+2026-06-10 12:48:28 Imported table: mig.PARTNERI (1222 rows).
+2026-06-10 12:48:28 Imported table: mig.PARTNERI-napomene (4508 rows).
+2026-06-10 12:48:28 Imported table: mig.Paste Errors (213 rows).
+2026-06-10 12:48:28 Imported table: mig.PLAN (710 rows).
+2026-06-10 12:48:28 Imported table: mig.Popis (0 rows).
+2026-06-10 12:48:28 Imported table: mig.PopisnaLista (0 rows).
+2026-06-10 12:48:28 Imported table: mig.poplist2 (0 rows).
+2026-06-10 12:48:28 Imported table: mig.Poreske grupe (5 rows).
+2026-06-10 12:48:29 Imported table: mig.PoreskeGrupe (6 rows).
+2026-06-10 12:48:29 Imported table: mig.PROMET (512 rows).
+2026-06-10 12:48:29 Imported table: mig.RacuniFirme (4 rows).
+2026-06-10 12:48:29 Imported table: mig.Radnici (25 rows).
+2026-06-10 12:48:29 Imported table: mig.REV (12 rows).
+2026-06-10 12:48:29 Imported table: mig.rj (17 rows).
+2026-06-10 12:48:29 Imported table: mig.robe (277 rows).
+2026-06-10 12:48:29 Imported table: mig.SALDBLAG (395 rows).
+2026-06-10 12:48:29 Imported table: mig.Sheet1 (106 rows).
+2026-06-10 12:48:29 Imported table: mig.Sheet11 (12 rows).
+2026-06-10 12:48:29 Imported table: mig.stavke rn otc (543 rows).
+2026-06-10 12:48:29 Imported table: mig.Stavke_Racuna (5330 rows).
+2026-06-10 12:48:29 Imported table: mig.StavkeKorisnika (5054 rows).
+2026-06-10 12:48:29 Imported table: mig.stavke-otc (543 rows).
+2026-06-10 12:48:29 Imported table: mig.Switchboard Items (25 rows).
+2026-06-10 12:48:29 Imported table: mig.TipoviKorisnika (72 rows).
+2026-06-10 12:48:29 Imported table: mig.Vrsta dokumenta (8 rows).
+2026-06-10 12:48:29 Imported table: mig.Workabsence (0 rows).
+2026-06-10 12:48:29 Imported table: mig.ZaglavljeFakt (369 rows).
+2026-06-10 12:48:29 Created FK: FK_Stavke_Racuna__052419A4_DB35_4D6C_AC8F_10DBE9142D18_
+2026-06-10 12:48:29 Created FK: FK_AOPSTRUKTURA_AOPAOPSTRUKTURA
+2026-06-10 12:48:29 Created FK: FK_SALDBLAG_BLAGAJNESALDBLAG
+2026-06-10 12:48:29 Created FK: FK_PROMET_DokumentiPROMET
+2026-06-10 12:48:29 Created FK: FK_PARTNERI_Grupe_partneraPARTNERI
+2026-06-10 12:48:29 Created FK: FK_DNEVNIK_naloziDNEVNIK
+2026-06-10 12:48:29 Created FK: FK_PROMET_OSPROMET
+2026-06-10 12:48:29 Skipped FK 'FK_hov_PARTNERIhov': Exception calling "ExecuteNonQuery" with "0" argument(s): "Column 'mig.PARTNERI.SIFRA' is not the same length or scale as referencing column 'hov.Sifra' in foreign key 'FK_hov_PARTNERIhov'. Columns participating in a foreign key relationship must be defined with the same length and scale.
+Could not create constraint or index. See previous errors."
+2026-06-10 12:48:29 Skipped FK 'FK_OTC_PARTNERIOTC': Exception calling "ExecuteNonQuery" with "0" argument(s): "Column 'mig.PARTNERI.SIFRA' is not the same length or scale as referencing column 'OTC.Sifra' in foreign key 'FK_OTC_PARTNERIOTC'. Columns participating in a foreign key relationship must be defined with the same length and scale.
+Could not create constraint or index. See previous errors."
+2026-06-10 12:48:29 Skipped FK 'FK_otc_fakt_PARTNERIotc_fakt': Exception calling "ExecuteNonQuery" with "0" argument(s): "Column 'mig.PARTNERI.SIFRA' is not the same length or scale as referencing column 'otc-fakt.sifra' in foreign key 'FK_otc_fakt_PARTNERIotc_fakt'. Columns participating in a foreign key relationship must be defined with the same length and scale.
+Could not create constraint or index. See previous errors."
+2026-06-10 12:48:29 Skipped FK 'FK_PARTNERI_napomene_PARTNERIPARTNERI_napomene': Exception calling "ExecuteNonQuery" with "0" argument(s): "Column 'mig.PARTNERI.SIFRA' is not the same length or scale as referencing column 'PARTNERI-napomene.SIFRA' in foreign key 'FK_PARTNERI_napomene_PARTNERIPARTNERI_napomene'. Columns participating in a foreign key relationship must be defined with the same length and scale.
+Could not create constraint or index. See previous errors."
+2026-06-10 12:48:29 Skipped FK 'FK_ZaglavljeFakt_PARTNERIZaglavljeFakt': Exception calling "ExecuteNonQuery" with "0" argument(s): "Column 'mig.PARTNERI.SIFRA' is not the same length or scale as referencing column 'ZaglavljeFakt.SifraKupca' in foreign key 'FK_ZaglavljeFakt_PARTNERIZaglavljeFakt'. Columns participating in a foreign key relationship must be defined with the same length and scale.
+Could not create constraint or index. See previous errors."
+2026-06-10 12:48:29 Skipped FK 'FK_DNEVNIK_PLANDNEVNIK': Exception calling "ExecuteNonQuery" with "0" argument(s): "Column 'mig.PLAN.KONTO' is not the same length or scale as referencing column 'dnevnik.KONTO' in foreign key 'FK_DNEVNIK_PLANDNEVNIK'. Columns participating in a foreign key relationship must be defined with the same length and scale.
+Could not create constraint or index. See previous errors."
+2026-06-10 12:48:29 Created FK: FK_PopisnaLista_PopisPopisnaLista
+2026-06-10 12:48:29 Created FK: FK_robe_Poreske_gruperobe
+2026-06-10 12:48:29 Created FK: FK_PARTNERI_RacuniFirmePARTNERI
+2026-06-10 12:48:30 Created FK: FK_fakture_robefakture
+2026-06-10 12:48:30 Created FK: FK_fakture_ZaglavljeFaktfakture
+2026-06-10 12:48:30 Validation complete: 56 tables, 51 primary keys, 12 foreign keys created, 6 foreign keys skipped.
+2026-06-10 12:48:30 Migration completed successfully.

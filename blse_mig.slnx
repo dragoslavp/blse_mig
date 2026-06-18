@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Default" />
+    <Platform Name="Default" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="migrate-firma-to-company.sql" />
+    <File Path="migrate-plan-to-accounting-plan-account.sql" />
+  </Folder>
+</Solution>
